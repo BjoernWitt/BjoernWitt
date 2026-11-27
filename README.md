@@ -50,7 +50,7 @@
   <img width="12" />    
   <img src="https://github.com/devicons/devicon/blob/v2.18.0/icons/eclipse/eclipse-original.svg" height="40" alt="eclipse logo" title="Eclipse IDE" />  
   <img width="12" />    
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo" title="VisualSource Code />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo" title="VisualSource Code" />
 </div>
 <h2>Issue Tracking & Projektmanagement</h2>
 <div data-importer="techs" align="left">
