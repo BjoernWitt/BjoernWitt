@@ -13,8 +13,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo" title="NodeJS" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webstorm/webstorm-original.svg" height="40" alt="webstorm logo" title="Web-Storm" />
-
-  <span>ExtJS</span>
   <span>Angular</span>
 </div>
 <h2>Backend</h2>
@@ -28,7 +26,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo" title="PostgreSql Database"  />
   <img width="12" />
 </div>
-<h2>Sourcecode Management, Continuos Integration and Build-Server</h2>
+<h2>Sourcecode Management</h2>
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="40" alt="gitlab logo" title="Gitlab" />
   <img width="12" />
