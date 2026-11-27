@@ -1,16 +1,19 @@
 <h2>Frontend</h2>
 <div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" title="Javascript"/>
+  <img src="https://github.com/BjoernWitt/BjoernWitt/blob/main/icons/javascript.svg" height="40" alt="javascript logo" title="Javascript"/>
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo" title="React"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo" title="HTML5" />
+  <img src="https://github.com/BjoernWitt/BjoernWitt/blob/main/icons/ext-js.svg" height="40" alt="extjs logo" title="ExtJS" />  
+  <img width="12" />  
+  <img src="https://github.com/BjoernWitt/BjoernWitt/blob/main/icons/html5.svg" height="40" alt="html5 logo" title="HTML5" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo" title="CSS" />  
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo" title="NodeJS" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webstorm/webstorm-original.svg" height="40" alt="webstorm logo" title="Web-Storm" />
+
   <span>ExtJS</span>
   <span>Angular</span>
 </div>
