@@ -17,6 +17,8 @@
 </div>
 <h2>Backend</h2>
 <div data-importer="techs" align="left">
+  <img src="https://github.com/BjoernWitt/BjoernWitt/blob/main/icons/Jakarta_ee.svg" height="40" alt="java logo" title="Jakarta EE" />
+  <img width="12" />  
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo" title="Java" />
   <img width="12" />  
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo" title="Docker"/>
