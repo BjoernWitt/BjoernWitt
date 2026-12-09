@@ -2,24 +2,19 @@
 <div data-importer="techs" align="left">
   <img src="https://github.com/BjoernWitt/BjoernWitt/blob/main/icons/angular.svg" height="40" alt="angular logo" title="Angular" />  
   <img width="12" />  
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo" title="React"  />
+  <img width="12" />
   <img src="https://github.com/BjoernWitt/BjoernWitt/blob/main/icons/typescript.svg" height="40" alt="typescript logo" title="Typescript" />  
   <img width="12" />  
-  <img src="https://github.com/BjoernWitt/BjoernWitt/blob/main/icons/javascript.svg" height="40" alt="javascript logo" title="Javascript"/>
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo" title="React"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo" title="NodeJS" />
   <img width="12" />
   <img src="https://github.com/BjoernWitt/BjoernWitt/blob/main/icons/ext-js.svg" height="40" alt="extjs logo" title="ExtJS" />  
   <img width="12" />  
+  <img src="https://github.com/BjoernWitt/BjoernWitt/blob/main/icons/javascript.svg" height="40" alt="javascript logo" title="Javascript"/>
+  <img width="12" />
   <img src="https://github.com/BjoernWitt/BjoernWitt/blob/main/icons/html5.svg" height="40" alt="html5 logo" title="HTML5" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo" title="CSS" />  
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo" title="NodeJS" />
-<!--    
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webstorm/webstorm-original.svg" height="40" alt="webstorm logo" title="Web-Storm" />
-  <span>Angular</span>
--->  
 </div>
 <h2>Backend</h2>
 <div data-importer="techs" align="left">
@@ -60,6 +55,9 @@
   <img src="https://github.com/devicons/devicon/blob/v2.18.0/icons/eclipse/eclipse-original.svg" height="40" alt="eclipse logo" title="Eclipse IDE" />  
   <img width="12" />    
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo" title="VisualSource Code" />
+<!--  
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webstorm/webstorm-original.svg" height="40" alt="webstorm logo" title="Web-Storm" />  
+  -->
 </div>
 <h2>Issue Tracking & Projektmanagement</h2>
 <div data-importer="techs" align="left">
